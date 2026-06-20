@@ -8,6 +8,8 @@ git rm --cached <file> = to get back to untracked state from staged state
 
 git commit -m "YOUR MESSAGE" =  to get staged file in tracked state in local repo 
 
-git restore <file> = to recover the deleted file "it will recovered to its previous state
+git restore <file> = to recover the deleted file "it will recovered to its previous state"
 
-mohit"
+mohit
+
+atul
