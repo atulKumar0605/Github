@@ -9,3 +9,15 @@ git rm --cached <file> = to get back to untracked state from staged state
 git commit -m "YOUR MESSAGE" =  to get staged file in tracked state in local repo 
 
 git restore <file> = to recover the deleted file "it will recovered to its previous status"
+
+#Local to Remote 
+
+git remote add origin <repository URL>  = to add your remote/github repository 
+
+git remote -v = to check the remote repository is added or not to the local repo
+
+git remote set-url origin <repo URL with generated Token from github > = git needs credentials to access the github repository 
+
+git push origin <branch-name> = to add the code to the remote / github repository 
+
+git clone < clone HTTPS URL> =  to clone the remote repo to the local repo 
