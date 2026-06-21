@@ -21,3 +21,5 @@ git remote set-url origin <repo URL with generated Token from github > = git nee
 git push origin <branch-name> = to add the code to the remote / github repository 
 
 git clone < clone HTTPS URL> =  to clone the remote repo to the local repo 
+
+git pull 
